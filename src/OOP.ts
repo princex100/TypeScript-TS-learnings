@@ -60,3 +60,51 @@ createboxobj.createBox()
 createboxobj.createBox()
 
 console.log(createboxobj.reveal());
+
+
+
+//Getters and Setters
+class temp{
+  private _name:string="name"
+
+  constructor(){
+
+  }
+
+  get name(){
+    return this._name
+  }
+
+  set name(name:string){
+    this.name=name
+  }
+}
+
+let obj=new temp();
+obj.name="prince"
+
+
+//statuc keyword
+//access properties and methods directly using classname
+class ekchai{
+  static shopname:string="shop1"
+
+  constructor(public flavor:string){
+    this.flavor=flavor
+  }
+
+}
+ekchai.shopname//using classname
+let k=new ekchai("ok")
+
+//abstract classes
+abstract class classone{
+    abstract makechai():void
+}
+
+class child extends classone{
+  makechai(): void {
+     console.log("making chai");
+     
+  }
+}
